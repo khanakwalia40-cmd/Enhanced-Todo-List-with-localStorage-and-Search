@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>L1 - Enhanced Todo List</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .completed { text-decoration: line-through; color: gray; }
+    li { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+    button { cursor: pointer; }
+    #search { margin-top: 10px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Enhanced Todo List</h1>
+
+  <input id="taskInput" type="text" placeholder="Enter a task" />
+  <button id="addBtn">Add Task</button>
+
+  <br />
+
+  <input id="search" type="text" placeholder="Search tasks..." />
+
+  <ul id="taskList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
